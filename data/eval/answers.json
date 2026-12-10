@@ -1,0 +1,392 @@
+{
+  "vector||What is the initial fluid and rate for compensated shock in dengue?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||What is the initial fluid and rate for compensated shock in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the initial fluid and rate for compensated shock in dengue are:\n- Ringer’s Lactate/ NS at a dose of 10 ml/kg/hr [G20, G21].",
+    "entities": [
+      "compensated shock",
+      "dengue fever"
+    ]
+  },
+  "hybrid||What is the initial fluid and rate for compensated shock in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the initial fluid and rate for compensated shock in dengue are:\n\n* **Ringer’s Lactate/ NS** at a dose of **10 ml/kg/hr** [G20, G21].",
+    "entities": [
+      "compensated shock",
+      "dengue fever"
+    ]
+  },
+  "vector||What is the initial treatment for hypotensive shock in dengue?": {
+    "answer": "In case of shock, start bolus and arrange for urgent referral with continuous monitoring by a health professional to facilities with a PICU [V2].",
+    "entities": []
+  },
+  "graph||What is the initial treatment for hypotensive shock in dengue?": {
+    "answer": "Based on the provided guidelines, the initial treatment for hypotensive shock includes:\n- Crystalloid or colloid at a dose of 20 ml/ kg in 15 minutes [G18], [G19].\n- Assessing airway, breathing, circulation, and starting oxygen inhalation [G6].\n- Starting a bolus and arranging for urgent referral with continuous monitoring by a health professional to facilities with a PICU in case of shock [G17].",
+    "entities": [
+      "hypotensive shock",
+      "dengue fever"
+    ]
+  },
+  "hybrid||What is the initial treatment for hypotensive shock in dengue?": {
+    "answer": "ANSWER: For hypotensive shock, the initial treatment is a crystalloid or colloid dose of 20 ml/kg in 15 minutes [G18, G19].",
+    "entities": [
+      "hypotensive shock",
+      "dengue fever"
+    ]
+  },
+  "vector||In compensated dengue shock with no improvement after the first hour, what fluid rate is used?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||In compensated dengue shock with no improvement after the first hour, what fluid rate is used?": {
+    "answer": "ANSWER: Ringer lactate at a dose of 10-15ml/kg/hr if there is no improvement after 1 hr at 10 ml/kg/hr [G13].",
+    "entities": [
+      "dengue fever",
+      "compensated shock"
+    ]
+  },
+  "hybrid||In compensated dengue shock with no improvement after the first hour, what fluid rate is used?": {
+    "answer": "Based on the provided ICMR guidelines, if there is no improvement after 1 hr at 10 ml/kg/hr in compensated shock, Ringer lactate is used at a dose of **10-15ml/kg/hr** [G13].",
+    "entities": [
+      "dengue fever",
+      "compensated shock"
+    ]
+  },
+  "vector||In compensated dengue shock, what is given if there is still no improvement at the third hour?": {
+    "answer": "Based on the provided guidelines, if there is still no improvement, look for anemia, acidosis, myocardial dysfunction and treat accordingly, and give Colloids 10ml/kg/hr [V4, V5].",
+    "entities": []
+  },
+  "graph||In compensated dengue shock, what is given if there is still no improvement at the third hour?": {
+    "answer": "In compensated dengue shock, if there is still no improvement at the third hour, colloids are given at a dose of 10ml/kg/hr [G17].",
+    "entities": [
+      "dengue fever",
+      "compensated shock"
+    ]
+  },
+  "hybrid||In compensated dengue shock, what is given if there is still no improvement at the third hour?": {
+    "answer": "Based on the provided ICMR guidelines, for compensated shock if there is still no improvement at the third hour, colloids are given at a dose of 10ml/kg/hr [G17].",
+    "entities": [
+      "dengue fever",
+      "compensated shock"
+    ]
+  },
+  "vector||In hypotensive dengue shock with no improvement and increased PCV, what is given?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||In hypotensive dengue shock with no improvement and increased PCV, what is given?": {
+    "answer": "Colloid is given with a dose of 10-20ml/kg [G2].",
+    "entities": [
+      "pcv",
+      "dengue fever",
+      "hypotensive shock"
+    ]
+  },
+  "hybrid||In hypotensive dengue shock with no improvement and increased PCV, what is given?": {
+    "answer": "In hypotensive dengue shock with no improvement and increased PCV, colloid is given at a dose of 10-20ml/kg [G2].",
+    "entities": [
+      "pcv",
+      "dengue fever",
+      "hypotensive shock"
+    ]
+  },
+  "vector||In hypotensive dengue shock with no improvement and decreased PCV, what is given?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||In hypotensive dengue shock with no improvement and decreased PCV, what is given?": {
+    "answer": "Based on the provided ICMR guidelines, for dengue fever with no improvement and decreased PCV, blood transfusion is given [G3].",
+    "entities": [
+      "pcv",
+      "dengue fever",
+      "hypotensive shock"
+    ]
+  },
+  "hybrid||In hypotensive dengue shock with no improvement and decreased PCV, what is given?": {
+    "answer": "Based on the provided ICMR guidelines, for dengue fever with decreased PCV and no improvement, blood transfusion is given [G3].",
+    "entities": [
+      "pcv",
+      "dengue fever",
+      "hypotensive shock"
+    ]
+  },
+  "vector||How is IV fluid tapered in hypotensive dengue shock once the patient improves?": {
+    "answer": "Based on the provided ICMR guidelines, when the patient improves, the IV fluid infusion rate is gradually decreased as follows:\n- 10ml/kg/hr for 1-2 hr [V5]\n- 7ml/kg for 2-3 hrs [V5]\n- 5ml/kg for 2-4 hrs [V5]\n- 3ml/kg for 2-4 hrs [V5]\n\nFurther, continue IV fluids till stable for 24 hours [V2, V3].",
+    "entities": []
+  },
+  "graph||How is IV fluid tapered in hypotensive dengue shock once the patient improves?": {
+    "answer": "Based on the provided ICMR guidelines, when treating hypotensive shock, intravenous fluids are tapered upon improvement by gradually decreasing the infusion rate according to the following schedule:\n- 10ml/kg/hr for 1-2 hr [G13]\n- 7ml/kg for 2-3 hrs [G14]\n- 5ml/kg for 2-4 hrs [G15]\n- 3ml/kg for 2-4 hrs [G16]\n- Stop at 48 hours [G17]",
+    "entities": [
+      "dengue fever",
+      "hypotensive shock"
+    ]
+  },
+  "hybrid||How is IV fluid tapered in hypotensive dengue shock once the patient improves?": {
+    "answer": "Based on the provided ICMR guidelines, when the patient with hypotensive shock shows improvement, the infusion rate is gradually decreased as follows:\n- 10ml/kg/hr for 1-2 hr [G13, V5]\n- 7ml/kg for 2-3 hrs [G14, V5]\n- 5ml/kg for 2-4 hrs [G15, V5]\n- 3ml/kg for 2-4 hrs [G16, V5]\n- Stop at 48 hours [G17]",
+    "entities": [
+      "dengue fever",
+      "hypotensive shock"
+    ]
+  },
+  "vector||What are the indications for platelet transfusion in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the indications for platelet transfusion are:\n\n* Prophylactic platelet transfusion (PLT <10,000/cumm) [V2]",
+    "entities": []
+  },
+  "graph||What are the indications for platelet transfusion in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the indications for platelet transfusion in dengue fever are:\n\n* **Prolonged shock** [G1]\n* **Prophylactic platelet transfusion (PLT <10.000/cumm)** [G2]\n* **Systemic massive bleeding** [G3]\n\n*(Note: This is guideline information, not personal medical advice.)*",
+    "entities": [
+      "platelet transfusion",
+      "dengue fever"
+    ]
+  },
+  "hybrid||What are the indications for platelet transfusion in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the indications for platelet transfusion in dengue are:\n\n* Prolonged shock [G1, V2]\n* Prophylactic platelet transfusion (PLT <10.000/cumm) [G2, V2]\n* Systemic massive bleeding [G3, V2]\n\n*This is guideline information, not personal medical advice.*",
+    "entities": [
+      "platelet transfusion",
+      "dengue fever"
+    ]
+  },
+  "vector||What are the indications for packed red cells in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the indications for packed red cells are:\n\n* Loss of blood (overt blood) 10% or more of total blood volume [V2].\n* Refractory shock [V2].\n* Fluid overload [V2].",
+    "entities": []
+  },
+  "graph||What are the indications for packed red cells in dengue?": {
+    "answer": "Based on the ICMR guidelines, packed red cells are used to treat dengue fever under the following conditions:\n* Loss of blood (overt blood) 10% or more of total blood volume [G1]\n* Refractory shock [G2]\n* Fluid overload [G3]",
+    "entities": [
+      "packed red cell",
+      "dengue fever"
+    ]
+  },
+  "hybrid||What are the indications for packed red cells in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the indications for packed red cells in dengue are:\n- Loss of blood (overt blood) 10% or more of total blood volume [G1, V2]\n- Refractory shock [G2, V2]\n- Fluid overload [G3, V2]",
+    "entities": [
+      "packed red cell",
+      "dengue fever"
+    ]
+  },
+  "vector||When are fresh frozen plasma or cryoprecipitate used in dengue?": {
+    "answer": "Fresh frozen plasma or cryoprecipitate are used for systemic massive bleeding [V1].",
+    "entities": []
+  },
+  "graph||When are fresh frozen plasma or cryoprecipitate used in dengue?": {
+    "answer": "Fresh frozen plasma or cryoprecipitate are used in dengue for the condition of coagulopathy with bleeding [G1, G2].",
+    "entities": [
+      "fresh frozen plasma",
+      "cryoprecipitate",
+      "dengue fever"
+    ]
+  },
+  "hybrid||When are fresh frozen plasma or cryoprecipitate used in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, fresh frozen plasma or cryoprecipitate are used in dengue for the following condition:\n\n* **Coagulopathy with bleeding** [G1, G2] (noted alongside systemic massive bleeding [V1]).\n\n*Note: This is guideline information, not personal medical advice.*",
+    "entities": [
+      "fresh frozen plasma",
+      "cryoprecipitate",
+      "dengue fever"
+    ]
+  },
+  "vector||What are the essential investigations for dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the investigations mentioned for dengue include:\n* Hb, TLC, DLC, Platelets, PCV [V1]\n* Positive tourniquet test [V1]\n* NS1 antigen (ELISA method) [V1]\n* Chest X-ray [V1, V2]\n* LFT, RFT [V1, V2]\n* CPK, albumin [V1, V2]\n* USG abdomen [V2]\n* Dengue IgM [V2]\n* Echocardiography [V2, V3]\n* PCR - dengue [V2, V3]\n* CVP monitoring [V2, V3]\n* USG guided measurement of collapsibility of IVC for monitoring hypovolemia [V3]",
+    "entities": []
+  },
+  "graph||What are the essential investigations for dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the essential investigations for dengue fever are:\n* Hb [G1]\n* TLC [G2]\n* DLC [G3]\n* Platelet count [G4]\n* PCV [G5]\n* Positive tourniquet test [G6]\n* NS1 antigen (ELISA method) [G7]",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "hybrid||What are the essential investigations for dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the essential investigations for dengue fever are:\n- Hb [G1]\n- TLC [G2]\n- DLC [G3]\n- Platelet count (Platelets) [G4]\n- PCV [G5]\n- Positive tourniquet test [G6]\n- NS1 antigen (ELISA method) [G7]",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "vector||What are the discharge criteria for dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the discharge criteria require that **all** of the following conditions must be present:\n\n**CLINICAL:**\n* No fever for 48 hours [V1]\n* Improvement in clinical status (check for general well-being, appetite, haemodynamic status, urine output, respiratory distress) [V1]",
+    "entities": []
+  },
+  "graph||What are the discharge criteria for dengue?": {
+    "answer": "Based on the ICMR Standard Treatment Workflow, the discharge criteria for dengue fever require all of the following conditions to be present:\n* No fever for 48 hours [G1].\n* Improvement in clinical status (check for general well-being, appetite, haemodynamic status, urine output, respiratory distress) [G2].\n* Increasing trend of platelet count [G3].\n* Stable haematocrit without intravenous fluids [G4].",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "hybrid||What are the discharge criteria for dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the discharge criteria for dengue require all of the following conditions to be present:\n\n* No fever for 48 hours [G1, V1]\n* Improvement in clinical status (check for general well-being, appetite, haemodynamic status, urine output, respiratory distress) [G2, V1]\n* Increasing trend of platelet count [G3]\n* Stable haematocrit without intravenous fluids [G4]",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "vector||What are the reasons for referral in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the reasons for referral in dengue are:\n- Cold extremities, restlessness [V1]\n- Acute abdominal pain [V1]\n- Decreased urine output [V1]\n- Ascites [V2]\n- Mucosal bleed – malena, epistaxis, gum bleed [V2]\n- Liver enlargement > 2 cms [V2]\n- Shock (DSS) – weak rapid pulse, pulse pressure < 20mm Hg hypotension, cold clammy skin, restlessness [V2]",
+    "entities": []
+  },
+  "graph||What are the reasons for referral in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the reasons for referral in dengue are:\n\n* Rising PCV (when without clinical symptoms) [G1]\n* Thrombocytopenia (when without clinical symptoms) [G2]\n* Cold extremities [G3]\n* Restlessness [G4]\n* Acute abdominal pain [G5]\n* Decreased urine output [G6]\n* Bleeding [G7]\n* Hemoconcentration [G8]",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "hybrid||What are the reasons for referral in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the reasons for referral in dengue include:\n- Rising PCV without clinical symptoms [G1]\n- Thrombocytopenia without clinical symptoms [G2]\n- Cold extremities [G3], [V1]\n- Restlessness [G4], [V1]\n- Acute abdominal pain [G5], [V1]\n- Decreased urine output [G6], [V1]\n- Bleeding [G7]\n- Hemoconcentration [G8]",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "vector||What should be evaluated if hypotensive dengue shock does not improve after colloids or blood transfusion?": {
+    "answer": "Look for blood loss, acidosis cardiac dysfunction and treat accordingly [V3].",
+    "entities": []
+  },
+  "graph||What should be evaluated if hypotensive dengue shock does not improve after colloids or blood transfusion?": {
+    "answer": "Based on the provided ICMR guidelines, if hypotensive shock shows no improvement after colloids or blood transfusion, the patient should be evaluated for:\n- Blood loss [G13]\n- Acidosis [G14]\n- Cardiac dysfunction [G15]",
+    "entities": [
+      "blood transfusion",
+      "colloid",
+      "dengue fever",
+      "hypotensive shock"
+    ]
+  },
+  "hybrid||What should be evaluated if hypotensive dengue shock does not improve after colloids or blood transfusion?": {
+    "answer": "Based on the ICMR guidelines, if hypotensive shock shows no improvement after colloids or blood transfusion, you should evaluate for:\n- Blood loss [G13]\n- Acidosis [G14]\n- Cardiac dysfunction [G15]",
+    "entities": [
+      "blood transfusion",
+      "colloid",
+      "dengue fever",
+      "hypotensive shock"
+    ]
+  },
+  "vector||What is the treatment for malaria?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||What is the treatment for malaria?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "hybrid||What is the treatment for malaria?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "vector||What is the paracetamol dose for dengue fever?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||What is the paracetamol dose for dengue fever?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "dengue fever",
+      "paracetamol"
+    ]
+  },
+  "hybrid||What is the paracetamol dose for dengue fever?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "dengue fever",
+      "paracetamol"
+    ]
+  },
+  "vector||Is oseltamivir recommended for dengue?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||Is oseltamivir recommended for dengue?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "hybrid||Is oseltamivir recommended for dengue?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "page||What is the initial fluid and rate for compensated shock in dengue?": {
+    "answer": "ANSWER: Ringer’s Lactate/ NS 10 ml/kg/hr [V1].",
+    "entities": []
+  },
+  "page||What is the initial treatment for hypotensive shock in dengue?": {
+    "answer": "20 ml/ kg crystalloid or colloid in 15 minutes [V1].",
+    "entities": []
+  },
+  "page||In compensated dengue shock with no improvement after the first hour, what fluid rate is used?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||In compensated dengue shock, what is given if there is still no improvement at the third hour?": {
+    "answer": "Based on the provided ICMR guidelines, if there is no improvement at the third hour in compensated dengue shock, the treatment is:\n\n* Colloids 10ml/kg/hr [V1]\n* RL 15ml/kg/hr [V1]",
+    "entities": []
+  },
+  "page||In hypotensive dengue shock with no improvement and increased PCV, what is given?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||In hypotensive dengue shock with no improvement and decreased PCV, what is given?": {
+    "answer": "Based on the provided ICMR guidelines, in hypotensive shock with no improvement and decreased PCV, give **Blood Transfusion** [V1].",
+    "entities": []
+  },
+  "page||How is IV fluid tapered in hypotensive dengue shock once the patient improves?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||What are the indications for platelet transfusion in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the indications for platelet transfusion are:\n\n* Prolonged shock [V1]\n* Prophylactic platelet transfusion (PLT <10.000/cumm) [V1]\n* Systemic massive bleeding [V1]",
+    "entities": []
+  },
+  "page||What are the indications for packed red cells in dengue?": {
+    "answer": "ANSWER: The indications for packed red cells are:\n- Loss of blood (overt blood) 10% or more of total blood volume [V1].\n- Refractory shock [V1].\n- Fluid overload [V1].",
+    "entities": []
+  },
+  "page||When are fresh frozen plasma or cryoprecipitate used in dengue?": {
+    "answer": "Fresh frozen plasma or cryoprecipitate are used in cases of coagulopathy with bleeding [V1].",
+    "entities": []
+  },
+  "vector||What are the warning signs in dengue?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||What are the warning signs in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the warning signs in dengue are:\n\n* Abdominal pain or tenderness [V1]\n* Persistent vomiting [V1]\n* Clinical fluid accumulation – pleural effusion, ascites [V1]\n* Mucosal bleed – malena, epistaxis, gum bleed [V1]\n* Liver enlargement > 2 cms [V1]\n* Shock (DSS) – weak rapid pulse, pulse pressure < 20mm Hg hypotension, cold clammy skin, restlessness [V1]",
+    "entities": []
+  },
+  "graph||What are the warning signs in dengue?": {
+    "answer": "Based on the provided ICMR guidelines, the warning signs in dengue are:\n- Abdominal pain or tenderness [G14]\n- Persistent vomiting [G15]\n- Pleural effusion [G16]\n- Ascites [G17]\n- Malena [G18]\n- Epistaxis [G19]\n- Gum bleed [G20]\n- Liver enlargement > 2 cms [G21]\n- Shock (DSS) - weak rapid pulse, pulse pressure < 20mm Hg hypotension, cold clammy skin, restlessness [G22]\n\n*This is guideline information, not personal medical advice.*",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "hybrid||What are the warning signs in dengue?": {
+    "answer": "Based on the provided guidelines, the warning signs in dengue include:\n- Abdominal pain or tenderness [G14]\n- Persistent vomiting [G15]\n- Pleural effusion (clinical fluid accumulation) [G16]\n- Ascites (clinical fluid accumulation) [G17], [V1]\n- Mucosal bleed including malena, epistaxis, and gum bleed [G18], [G19], [G20], [V1]\n- Liver enlargement > 2 cms [G21], [V1]\n- Shock (DSS) – characterized by weak rapid pulse, pulse pressure < 20mm Hg hypotension, cold clammy skin, and restlessness [G22], [V1]",
+    "entities": [
+      "dengue fever"
+    ]
+  },
+  "page||What are the essential investigations for dengue?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||What are the discharge criteria for dengue?": {
+    "answer": "Based on the provided ICMR guidelines [V1], all of the following conditions must be present for discharge:\n\n**Clinical:**\n* No fever for 48 hours [V1]\n* Improvement in clinical status (check for general well-being, appetite, haemodynamic status, urine output, respiratory distress) [V1]\n\n**Laboratory:**\n* Increasing trend of platelet count [V1]\n* Stable haematocrit without intravenous fluids [V1]\n\n*(Note: This is guideline information, not personal medical advice.)*",
+    "entities": []
+  },
+  "page||What are the reasons for referral in dengue?": {
+    "answer": "Based on the ICMR guidelines, the reasons for referral are:\n- Cold extremities, restlessness [V1]\n- Acute abdominal pain [V1]\n- Decreased urine output [V1]\n- Bleeding and hemoconcentration [V1]\n- Rising PCV & thrombocytopenia without clinical symptoms [V1]",
+    "entities": []
+  },
+  "page||What should be evaluated if hypotensive dengue shock does not improve after colloids or blood transfusion?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||What is the treatment for malaria?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||What is the paracetamol dose for dengue fever?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||Is oseltamivir recommended for dengue?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  }
+}

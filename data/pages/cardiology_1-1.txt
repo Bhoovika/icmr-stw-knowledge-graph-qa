@@ -1,0 +1,259 @@
+Standard Treatment Workﬂow (STW)
+ATRIAL FIBRILLATION
+ICD-11-BC81.31
+CATEGORIZE AF
+• Paroxysmal AF: Episodes of AF for
+less than 7 days
+• Persistent AF: AF lasing from 7
+days to 1 year
+• Long standing perssistent AF: AF
+lasting for > 1 year
+• Permanent AF: AF with heart rate
+control as only option
+LOOK FOR IMMEDIATE INTERVENTION
+INDICATORS
+• Systolic BP 90 mmHg, HR > 150 or
+<50/min
+• Ongoing Angina
+• CHF or TIA or stroke
+• Major bleed on Oral
+Anti-coagulants
+CHOICE OF ANTI-COAGULATION
+• Direct oral anticoagulants (DOAC)
+• Aim for INR 2-3
+• Assess risk of bleeding
+• Take measures to reduce/ modify risk of bleeding
+• VKA only if severe M.S or metallic valve
+BASIC INVESTIGATIONS
+• Hemograms
+• Blood sugar, Creatinine
+• Electrolytes
+• 12 lead ECG
+WHAT TO LOOK FOR IN ECG ?
+• Ventricular rate
+• Chamber enlargement
+• Pre-excitation
+• Prior MI
+• Bundle branch block
+• QT interval
+OPTIONAL INVESTIGATIONS
+• Prolonged ECG monitoring
+• Trans-esophagial echocardiography
+• Exercise Stress Test
+• CT scan
+• MRI
+• EP study
+• Coronary angiography
+DESIRABLE INVESTIGATIONS
+• Plain X-ray chest
+• Thyroid evaluation
+• Liver function test
+• Troponins
+• Prothrombin time, INR (Coagulation
+proﬁle)
+• Echocardiography
+MEASURES TO REDUCE HIGH BLEEDING RISK
+• Control SBP to less than 140 mmHg
+• Avoid dietary indiscretions
+• Avoid concomitant aspirin, anti platelets, NSAIDs
+• Avoid alcohol
+• Correct anemia
+• Detailed clinical evaluation
+• Basic investigations
+• Careful ECG evaluation
+• Start OAC
+• Start Metoprolol/Diltiazem/Verapamil if HR >110/min &
+no evidence of CHF
+• Refer if indicators for early intervention
+WHEN TO 
+SUSPECT ?
+SYMPTOMS
+- Rapid rate palpitations with or without
+• General fatigue or weakness or
+exhaustion
+• Dizziness, near syncope or syncope
+• Shortness of breath
+• Chest pain
+- More marked on exertion
+LOOK FOR PRECIPITATING 
+FACTORS
+• Post (cardiac) surgery
+• Alcoholism or binge drinking
+• Myo-pericarditis or ACS
+• Pneumonitis or pulmonary
+embolism
+• Sepsis, hyperthyroidism
+SIGNS
+- Irregularly irregular pulse
+- Variable heart sound
+LOOK FOR RISK FACTORS
+• Prior valvular heart disease or
+CHF or MI
+• Prior TIA or stroke or embolic
+episode
+• Hypertension, DM,
+COPD,CKD, Obesity
+MANAGEMENT PRINCIPLES
+• Categorize AF
+• Look for immediate intervention
+indicators
+• Assess stroke risk & need for
+anti-coagulation
+• Assess bleeding risk
+• Need for rate control
+• Consideration for rhythm control
+CHA2DS2-VASC
+HAS-BLED
+SCORE
+SCORE
+- Congestive heart failure/LV dysfunction
+- Hypertension
+- Aged > 75 years
+- Diabetes mellitus
+- Stroke/ TIA/ TE
+- Vascular disease [prior MI, PAD or aortic
+plaque]
+- Aged 65-74 years
+1
+1
+2
+1
+2
+1
+1
+1
+9
+9
+1
+1 or 2
+1
+1
+1
+1
+1
+- Hypertension i.e. uncontrolled BP
+- Abnormal renal/ liver function
+- Stroke
+- Bleeding tendency or
+predisposition
+- Labile INR
+- Age (e.g. >65)
+- Drugs (e.g. concomitant aspirin or
+NSAIDSs or alcohol
+Maximum Score
+STROKE RISK SCORE
+BLEEDING RISK SCORE
+OAC if score >1 
+Bleeding Risk High in score >3 
+HEART RATE CONTROL
+CONVERSION TO NSR
+In all patients except hemodynamic 
+instability
+Beta blocker or calcium blocker or 
+combination
+BB + digoxin in HF
+   Pharmacological Cardioversion
+   Long Term Rhythm Control
+Rate aim to be less than 110/ min
+Hemodynamic instability
+Uncontrolled symptoms despite HR 
+control
+Unacceptable rate control drug side 
+effects
+Patients’ preference 
+• Admit if indicators of early interventions
+• Immediate cardioversion after heparinization,if
+hemodynamic instability
+• Manage precipitating factors if any
+• Assess stroke, bleeding risk & coagulation parameters
+• Detailed echocardiogram
+• Start OAC (Oral Anticoagulant)
+• Control HR by single drug or combination of BB & Ca
+Blocker
+Refer HR uncontrolled or CHF or angina 
+AT PHC/CHC
+AT TERTIARY CENTRE
+AT DISTRICT HOSPITAL
+RHYTHM CONTROL
+CHF
+CAD
+Abnormal LVH
+Amiodarone
+CHF
+Normal Heart
+   CAD, LVH
+Amiodarone
+Flecainide
+Propafenone
+Sotalol
+Amiodarone
+Sotalol
+Flecainide
+Ibutilide
+Propafenone
+Pill in pocket
+(Flecainide 
+OR  
+Propafenone)
+Normal Heart
+Yes
+CHF
+No
+Symptomatic
+No
+NSR required
+Success-
+Pharmacological cardio version
+Yes
+Yes
+DC version
+Consider DC version
+No
+Clinical
+Follow-up
+Careful BB/Dig
+Amiodarone
+BB or Ca Block 
+or combine
+No
+No
+Yes
+Yes
+Continue 
+No
+Very rapid HR >130/ min
+Yes
+Hemodynamic Instability
+HR control 
+Aim <110/min
+HR > 110/ min
+Anti-coagulants in all Except
+• Limited period with reversible
+etiology
+• Score <2
+Conﬁrm by 12 channel rhythm strip
+MANAGEMENT ALGORITHM
+MANAGEMENT
+INVESTIGATIONS
+Sign/symptoms suugestive of AF
+      RESTORING RHYTHM, RESTORING FREEDOM
+• Re-assess clinical status, need and adequacy of OAC
+• Start NOAC (Non-Vitamin K antagonist Oral
+Anticoagulants)
+• Optimise management of underlying cardiac disease
+• Stress life style and AF risk factor modiﬁcation
+• Assess need for rhythm control and discuss pros & cons
+• Consider RFA in select patient
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and 
+are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by 
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+January/ 2026
+REFERENCES
+1.
+Joglar JA et al. 2023 ACC/AHA/ACCP/HRS guidelines for the diagnosis & management of AF: a report of ACC/AHA joint committee on clinical
+practice guidelines. 2024;149:e1-e156. doi:CIR.0000000000001193
+2.
+VanGelder et al. 2024 ESC guidelines for the management of AF developed in collaboration with EACTS. European Heart J.2024:45,3314-3414

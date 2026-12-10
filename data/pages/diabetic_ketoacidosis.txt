@@ -1,0 +1,141 @@
+Standard Treatment Workﬂow (STW)
+DIABETIC KETOACIDOSIS
+ICD-10-E11.10
+ABBREVIATIONS
+      KEEP A LOW THRESHOLD FOR TIMELY DIAGNOSIS AND MANAGEMENT OF DKA
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and 
+are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by 
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.
+©Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+WHEN TO 
+SUSPECT DKA 
+IF THERE IS 
+HISTORY OF
+May be the initial 
+presentation in T1DM
+Pain abdomen
+Recurrent vomiting 
+Rapid/labored breathing
+Altered sensorium
+ASSESS
+• Sensorium (GCS), pulse rate, blood 
+pressure, respiratory rate, 
+temperature
+• Signs of dehydration (dry tongue, 
+sunken eyes, skin turgor, urine 
+output)
+• Skipping/missing insulin doses
+• Fever/cough/loose stools/burning 
+micturition
+• Strict input/ output charting: every 1 hour
+▶ Report if urine output is <30ml/hour for 2
+  consecutive hours
+▶  One hour after starting the treatment: Till 
+resolution of DKA
+▶  BP and vital signs: every 1 hour
+▶  Blood glucose every 1 hour
+▶  Venous pH, Na, K, HCO3 : 2-4 hourly
+▶  Blood ketones (if available)/Urine for ketones: 
+12 hourly
+• After resolution of DKA: Blood glucose monitoring 
+every 4 hours
+• Replace ﬂuids – 1 l of 0.9% saline over ﬁrst hour 
+followed by 250-500 ml/hour (10-20ml/kg/hour 
+initially for children)
+• Administer regular insulin – 0.1 IU/kg IV then 0.1 
+IU/kg/hour IV infusion
+• Double infusion rate if less than 10% fall in blood 
+glucose after 1 hour 
+• When blood glucose < 250 mg/dl, add 5% dextrose 
+@ 50 ml/hour
+• Supplement potassium before insulin if serum K+  
+< 3.3 mEq/L (or ECG changes)
+• Replace potassium @ 10-20 mEq/hour with insulin 
+infusion if serum K+ < 5.5 mEq/L
+• If pH < 7.0, add sodium bicarbonate; 50 mmol in 
+200 ml sterile water over 2 hour
+• Bicarbonate should be given only: if pH is less 
+than 6.9 or if pH is less than 7.1 along with 
+hypotension or if hyperkalemia is present
+• Initiating Insulin therapy before I/V ﬂuid therapy
+• Failure to review ﬂuid replacement therapy 
+particularly in elderly patients
+• Failure to identify underlying cause
+• Search for another cause of obtundation: If the 
+osmolality is <than 320 mOsm/kg H2O 
+• Potassium: may be normal despite depletion of body 
+stores due to metabolic acidosis
+• Elevated total leucocyte count does not suggest 
+presence of infection until more than >15 X 109/l
+• Monitor for cerebral edema especially in childern
+• Body temperature cannot be used as a guide to 
+presence of infection
+• Hyperamylasemia: Cannot be used as a marker for 
+diagnosis of pancreatitis
+• Hypertriglycredemia: can cause 
+pseudohyponatremia and when marked 
+precipitates pancreatitis
+• Ketosis may worsen paradoxically with successful 
+treatment initially
+• Stopping I/V insulin before S/C insulin given
+Mild
+Sever case: ICU Admission
+pH
+7.25-7.3
+15-18
+Alert
+7.0-7.25
+10-15
+Mild
+Drowsiness
+<7.0
+<10
+Stupor/
+Coma
+HCO3
+Level of 
+Sensorium
+Moderate
+Severe
+ASSESS SEVERITY OF DKA
+LOOK & ADDRESS FOR PRECIPITATING FACTORS
+• Spot capillary blood glucose (venous 
+blood preferable in case of shock)
+• Serum ketone/urine ketone by dipstick)
+• VBG (for pH, bicarbonate, anion gap)
+• Na+/K+/BUN/Creatinine/ECG
+INVESTIGATIONS
+MONITORING
+TREATMENT
+MANAGEMENT
+• Patient accepting orally, blood glucose consistently < 250 mg/dl, normalization of anion gap and correction 
+of metabolic acidosis
+• Administer SC dose of long/intermediate-acting & short acting insulin at least 30 mins before stopping 
+insulin infusion. Shift to basal-bolus/pre-mixed insulin regimen
+WHEN TO STOP INSULIN INFUSION?
+COMMON ERRORS/PITFALLS IN DKA DIAGNOSIS AND MANAGEMENT
+BUN: Blood urea nitrogen 
+ 
+ 
+ 
+GCS: Glasgow coma scale 
+ 
+ 
+SC: Subcutaneous
+DKA: Diabetic ketoacidosis 
+ 
+ 
+ 
+I/V: Intravenous  
+ 
+ 
+ 
+VBG: Venous blood gas
+ECG: Electrocardiogram 
+ 
+ 
+ 
+ICU: Intensive care unit
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+July/ 2022
