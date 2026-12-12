@@ -6,6 +6,9 @@ TRIPLES = pathlib.Path("data/triples")
 OUT = pathlib.Path("data/graph"); OUT.mkdir(parents=True, exist_ok=True)
 
 SYNONYMS = {
+    "serum creatinine": "creatinine",
+    "echo": "echocardiography",
+    "ticagralor": "ticagrelor",
     "electrocardiogram": "ecg",
     "dengue": "dengue fever",
     "dka": "diabetic ketoacidosis",

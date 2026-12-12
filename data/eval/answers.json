@@ -388,5 +388,481 @@
   "page||Is oseltamivir recommended for dengue?": {
     "answer": "Not covered in the provided ICMR guidelines.",
     "entities": []
+  },
+  "vector||What is the initial fluid replacement in diabetic ketoacidosis?": {
+    "answer": "Replace ﬂuids – 1 l of 0.9% saline over ﬁrst hour followed by 250-500 ml/hour (10-20ml/kg/hour initially for children) [V1, V2].",
+    "entities": []
+  },
+  "page||What is the initial fluid replacement in diabetic ketoacidosis?": {
+    "answer": "Replace fluids – 1 l of 0.9% saline over first hour followed by 250-500 ml/hour (10-20ml/kg/hour initially for children) [V1].",
+    "entities": []
+  },
+  "graph||What is the initial fluid replacement in diabetic ketoacidosis?": {
+    "answer": "ANSWER: 1 l of 0.9% saline over first hour [G3].",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||What is the initial fluid replacement in diabetic ketoacidosis?": {
+    "answer": "Based on the provided ICMR guidelines, the initial fluid replacement in diabetic ketoacidosis is **1 l of 0.9% saline over first hour** [G3].",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||What insulin regimen is used in DKA?": {
+    "answer": "Administer regular insulin – 0.1 IU/kg IV then 0.1 IU/kg/hour IV infusion • Double infusion rate if less than 10% fall in blood glucose after 1 hour [V3].",
+    "entities": []
+  },
+  "page||What insulin regimen is used in DKA?": {
+    "answer": "ANSWER: Administer regular insulin – 0.1 IU/kg IV then 0.1 IU/kg/hour IV infusion [V1]. Double infusion rate if less than 10% fall in blood glucose after 1 hour [V1]. Administer SC dose of long/intermediate-acting & short acting insulin at least 30 mins before stopping insulin infusion and shift to basal-bolus/pre-mixed insulin regimen [V1].",
+    "entities": []
+  },
+  "graph||What insulin regimen is used in DKA?": {
+    "answer": "Based on the provided ICMR guidelines, the insulin regimen for diabetic ketoacidosis (DKA) is:\n\n* **Initial IV bolus:** Regular insulin at a dose of 0.1 IU/kg IV [G24].\n* **Maintenance IV infusion:** Regular insulin at a dose of 0.1 IU/kg/hour IV infusion [G25].\n\n*(Note: Initiating insulin therapy before IV fluid therapy is contraindicated [G1].)*",
+    "entities": [
+      "insulin",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||What insulin regimen is used in DKA?": {
+    "answer": "Based on the provided ICMR guidelines, the insulin regimen for diabetic ketoacidosis (DKA) is:\n\n* **Initial IV bolus:** Regular insulin at a dose of 0.1 IU/kg IV [G24].\n* **Maintenance IV infusion:** Regular insulin at a dose of 0.1 IU/kg/hour IV infusion [G25, V1, V3].\n* **Adjustment:** Double the infusion rate if there is less than a 10% fall in blood glucose after 1 hour [V1, V3].\n* **Contraindication:** Initiating insulin therapy before intravenous (IV) fluid therapy is contraindicated [G1].",
+    "entities": [
+      "insulin",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||What is done if blood glucose falls by less than 10% after the first hour of insulin in DKA?": {
+    "answer": "Double infusion rate if less than 10% fall in blood glucose after 1 hour [V1, V3].",
+    "entities": []
+  },
+  "page||What is done if blood glucose falls by less than 10% after the first hour of insulin in DKA?": {
+    "answer": "Double infusion rate if less than 10% fall in blood glucose after 1 hour [V1].",
+    "entities": []
+  },
+  "graph||What is done if blood glucose falls by less than 10% after the first hour of insulin in DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "blood glucose",
+      "insulin",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||What is done if blood glucose falls by less than 10% after the first hour of insulin in DKA?": {
+    "answer": "ANSWER: Double infusion rate if less than 10% fall in blood glucose after 1 hour [V1, V3].",
+    "entities": [
+      "blood glucose",
+      "insulin",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||When is dextrose added during DKA treatment and at what rate?": {
+    "answer": "When blood glucose is < 250 mg/dl, add 5% dextrose @ 50 ml/hour [V1].",
+    "entities": []
+  },
+  "page||When is dextrose added during DKA treatment and at what rate?": {
+    "answer": "ANSWER: Dextrose is added when blood glucose is < 250 mg/dl, at a rate of 5% dextrose @ 50 ml/hour [V1].",
+    "entities": []
+  },
+  "graph||When is dextrose added during DKA treatment and at what rate?": {
+    "answer": "When blood glucose < 250 mg/dl, add 5% dextrose @ 50 ml/hour [G8].",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||When is dextrose added during DKA treatment and at what rate?": {
+    "answer": "When blood glucose < 250 mg/dl, add 5% dextrose @ 50 ml/hour [G8].",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||When should potassium be given before insulin in DKA?": {
+    "answer": "Potassium should be supplemented before insulin if serum K+ < 3.3 mEq/L (or ECG changes) [V1, V2].",
+    "entities": []
+  },
+  "page||When should potassium be given before insulin in DKA?": {
+    "answer": "Supplement potassium before insulin if serum K+ < 3.3 mEq/L (or ECG changes) [V1].",
+    "entities": []
+  },
+  "graph||When should potassium be given before insulin in DKA?": {
+    "answer": "Potassium should be supplemented before insulin if serum K+ < 3.3 mEq/L or ECG changes [G1].",
+    "entities": [
+      "potassium",
+      "insulin",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||When should potassium be given before insulin in DKA?": {
+    "answer": "Supplement potassium before insulin if serum K+ < 3.3 mEq/L (or ECG changes) [G1, V1, V2].",
+    "entities": [
+      "potassium",
+      "insulin",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||At what rate is potassium replaced during insulin infusion in DKA, and below what serum level?": {
+    "answer": "Based on the provided ICMR guidelines, potassium is replaced at a rate of 10-20 mEq/hour with insulin infusion if the serum K+ is < 5.5 mEq/L [V1].",
+    "entities": []
+  },
+  "page||At what rate is potassium replaced during insulin infusion in DKA, and below what serum level?": {
+    "answer": "Based on the provided ICMR guidelines, potassium is replaced at the rate of 10-20 mEq/hour with insulin infusion if serum K+ is < 5.5 mEq/L [V1].",
+    "entities": []
+  },
+  "graph||At what rate is potassium replaced during insulin infusion in DKA, and below what serum level?": {
+    "answer": "Based on the ICMR guidelines, potassium is replaced at a rate of **10-20 mEq/hour** with insulin infusion if serum K+ is **< 5.5 mEq/L** [G3].",
+    "entities": [
+      "insulin infusion",
+      "potassium",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||At what rate is potassium replaced during insulin infusion in DKA, and below what serum level?": {
+    "answer": "Potassium is replaced at a rate of 10-20 mEq/hour with insulin infusion if serum K+ is < 5.5 mEq/L [G3].",
+    "entities": [
+      "insulin infusion",
+      "potassium",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||How is sodium bicarbonate given in DKA?": {
+    "answer": "Based on the provided ICMR guidelines, sodium bicarbonate is given as follows:\n\n* Add sodium bicarbonate: 50 mmol in 200 ml sterile water over 2 hour [V1].\n* Bicarbonate should be given only: if pH is less than 6.9 or if pH is less than 7.1 along with hypotension or if hyperkalemia is present [V2].",
+    "entities": []
+  },
+  "page||How is sodium bicarbonate given in DKA?": {
+    "answer": "ANSWER: \n- If pH < 7.0, add sodium bicarbonate; 50 mmol in 200 ml sterile water over 2 hour [V1].\n- Bicarbonate should be given only: if pH is less than 6.9 or if pH is less than 7.1 along with hypotension or if hyperkalemia is present [V1].",
+    "entities": []
+  },
+  "graph||How is sodium bicarbonate given in DKA?": {
+    "answer": "Sodium bicarbonate is given as 50 mmol in 200 ml sterile water over 2 hour if pH is less than 6.9 or if pH is less than 7.1 along with hypotension or if hyperkalemia is present [G1].",
+    "entities": [
+      "sodium bicarbonate",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||How is sodium bicarbonate given in DKA?": {
+    "answer": "Sodium bicarbonate is given as 50 mmol in 200 ml sterile water over 2 hour [G1, V1] if pH is less than 6.9 or if pH is less than 7.1 along with hypotension or if hyperkalemia is present [G1, V2].",
+    "entities": [
+      "sodium bicarbonate",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||When should bicarbonate be given in DKA?": {
+    "answer": "Based on the provided ICMR guidelines, sodium bicarbonate should be given only:\n- If pH is less than 6.9 [V1, V2]\n- Or if pH is less than 7.1 along with hypotension [V2]\n- Or if hyperkalemia is present [V2]",
+    "entities": []
+  },
+  "page||When should bicarbonate be given in DKA?": {
+    "answer": "Bicarbonate should be given only: if pH is less than 6.9 or if pH is less than 7.1 along with hypotension or if hyperkalemia is present [V1].",
+    "entities": []
+  },
+  "graph||When should bicarbonate be given in DKA?": {
+    "answer": "ANSWER: Bicarbonate should be given in diabetic ketoacidosis if pH is less than 6.9 or if pH is less than 7.1 along with hypotension or if hyperkalemia is present [G9].",
+    "entities": [
+      "bicarbonate",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||When should bicarbonate be given in DKA?": {
+    "answer": "Bicarbonate should be given only: if pH is less than 6.9 or if pH is less than 7.1 along with hypotension or if hyperkalemia is present [V1, V2].",
+    "entities": [
+      "bicarbonate",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||How often should blood glucose and vital signs be checked during DKA treatment?": {
+    "answer": "Based on the provided ICMR guidelines:\n- Blood glucose should be checked every 1 hour [V1, V2].\n- BP and vital signs should be checked every 1 hour [V1].",
+    "entities": []
+  },
+  "page||How often should blood glucose and vital signs be checked during DKA treatment?": {
+    "answer": "ANSWER: Blood glucose and vital signs should be checked every 1 hour (One hour after starting the treatment: Till resolution of DKA) [V1].",
+    "entities": []
+  },
+  "graph||How often should blood glucose and vital signs be checked during DKA treatment?": {
+    "answer": "Blood glucose and vital signs should be checked every 1 hour one hour after starting the treatment until the resolution of DKA [G10, G12, G19].",
+    "entities": [
+      "blood glucose",
+      "vital signs",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||How often should blood glucose and vital signs be checked during DKA treatment?": {
+    "answer": "Based on the provided ICMR guidelines, blood glucose and vital signs should be checked every 1 hour (one hour after starting the treatment: till resolution of DKA) [G10, G12]. After resolution of DKA, blood glucose monitoring should be done every 4 hours [V2].",
+    "entities": [
+      "blood glucose",
+      "vital signs",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||How often is blood glucose monitored after DKA has resolved?": {
+    "answer": "Blood glucose monitoring every 4 hours [V1].",
+    "entities": []
+  },
+  "page||How often is blood glucose monitored after DKA has resolved?": {
+    "answer": "After resolution of DKA: Blood glucose monitoring every 4 hours [V1].",
+    "entities": []
+  },
+  "graph||How often is blood glucose monitored after DKA has resolved?": {
+    "answer": "Based on the provided ICMR guidelines, blood glucose monitoring after the resolution of DKA is performed every 4 hours [G2].",
+    "entities": [
+      "blood glucose",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||How often is blood glucose monitored after DKA has resolved?": {
+    "answer": "After resolution of DKA: Blood glucose monitoring every 4 hours [G2, V1].",
+    "entities": [
+      "blood glucose",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||When should low urine output be reported in DKA?": {
+    "answer": "Urine output should be reported if it is <30ml/hour for 2 consecutive hours [V1, V2].",
+    "entities": []
+  },
+  "page||When should low urine output be reported in DKA?": {
+    "answer": "Report if urine output is <30ml/hour for 2 consecutive hours [V1].",
+    "entities": []
+  },
+  "graph||When should low urine output be reported in DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "urine output",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||When should low urine output be reported in DKA?": {
+    "answer": "Based on the ICMR guidelines, low urine output should be reported if it is <30ml/hour for 2 consecutive hours [V1, V2].",
+    "entities": [
+      "urine output",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||When can the insulin infusion be stopped in DKA?": {
+    "answer": "Insulin infusion can be stopped when the patient is accepting orally, blood glucose is consistently < 250 mg/dl, there is normalization of the anion gap, and correction of metabolic acidosis [V1, V5]. Additionally, a subcutaneous (SC) dose of long/intermediate-acting and short acting insulin must be administered at least 30 mins before stopping the insulin infusion [V1, V5].",
+    "entities": []
+  },
+  "page||When can the insulin infusion be stopped in DKA?": {
+    "answer": "Insulin infusion can be stopped when the following conditions are met:\n- Patient accepting orally, blood glucose consistently < 250 mg/dl, normalization of anion gap and correction of metabolic acidosis [V1].\n- Administer SC dose of long/intermediate-acting & short acting insulin at least 30 mins before stopping insulin infusion [V1].",
+    "entities": []
+  },
+  "graph||When can the insulin infusion be stopped in DKA?": {
+    "answer": "Based on the provided ICMR guidelines, insulin infusion can be stopped when the patient meets the following criteria:\n- Patient accepting orally [G1].\n- Blood glucose consistently < 250 mg/dl [G1, G2].\n- Normalization of anion gap [G1, G3].\n- Correction of metabolic acidosis [G1, G4].\n\nAdditionally, a subcutaneous dose of long/intermediate-acting and short-acting insulin should be administered at least 30 mins before stopping the insulin infusion [G5].",
+    "entities": [
+      "insulin infusion",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||When can the insulin infusion be stopped in DKA?": {
+    "answer": "Based on the provided ICMR guidelines, insulin infusion can be stopped when the following criteria are met:\n- Patient accepting orally, blood glucose consistently < 250 mg/dl, normalization of anion gap and correction of metabolic acidosis [G1], [V1], [V5].\n- Blood glucose consistently < 250 mg/dl [G2].\n- Normalization of anion gap [G3].\n- Correction of metabolic acidosis [G4].\n\nAdditionally, a subcutaneous dose of long/intermediate-acting & short acting insulin must be administered at least 30 mins before stopping the insulin infusion [G5], [V1], [V5].",
+    "entities": [
+      "insulin infusion",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||What defines severe DKA and where should it be managed?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||What defines severe DKA and where should it be managed?": {
+    "answer": "Severe DKA is defined by:\n- pH: <7.0 [V1]\n- HCO3: <10 [V1]\n- Level of Sensorium: Stupor/Coma [V1]\n\nIt should be managed with ICU Admission (Severe case: ICU Admission) [V1].",
+    "entities": []
+  },
+  "graph||What defines severe DKA and where should it be managed?": {
+    "answer": "Severe diabetic ketoacidosis is defined by a pH <7.0, HCO3 <10, and level of sensorium as stupor/coma [G14]. Severe cases require Intensive Care Unit (ICU) admission [G28].",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||What defines severe DKA and where should it be managed?": {
+    "answer": "Severe DKA is defined by a pH <7.0, HCO3 <10, and level of sensorium being stupor/coma [G14, G28]. Severe cases require intensive care unit admission [G28].",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||When should DKA be suspected?": {
+    "answer": "Based on the provided ICMR guidelines, DKA should be suspected if there is a history of:\n- May be the initial presentation in T1DM [V1]\n- Pain abdomen [V1]\n- Recurrent vomiting [V1]\n- Rapid/labored breathing [V1]",
+    "entities": []
+  },
+  "page||When should DKA be suspected?": {
+    "answer": "DKA should be suspected if there is history of:\n- Pain abdomen [V1]\n- Recurrent vomiting [V1]\n- Rapid/labored breathing [V1]\n- Altered sensorium [V1]\n- Skipping/missing insulin doses [V1]\n- Fever/cough/loose stools/burning micturition [V1]\n- It may also be the initial presentation in T1DM [V1]",
+    "entities": []
+  },
+  "graph||When should DKA be suspected?": {
+    "answer": "Based on the provided context, diabetic ketoacidosis (DKA) should be suspected when the following symptoms are present:\n- Pain abdomen [G2]\n- Recurrent vomiting [G3]\n- Rapid/labored breathing [G4]\n- Altered sensorium [G5]\n\nAdditionally, it may be the initial presentation in type 1 diabetes mellitus [G1].",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||When should DKA be suspected?": {
+    "answer": "DKA should be suspected if there is a history of:\n- May be the initial presentation in T1DM [G1], [V1]\n- Pain abdomen [G2], [V1]\n- Recurrent vomiting [G3], [V1]\n- Rapid/labored breathing [G4], [V1]",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||What are the investigations for DKA?": {
+    "answer": "Based on the provided ICMR guidelines, the investigations for DKA are:\n\n* Spot capillary blood glucose (venous blood preferable in case of shock) [V1]\n* Serum ketone/urine ketone by dipstick [V1]\n* VBG (for pH, bicarbonate, anion gap) [V1]\n* $\\text{Na}^+$/$\\text{K}^+$/BUN/Creatinine/ECG [V1]\n* Blood ketones (if available)/Urine for ketones [V2, V3]",
+    "entities": []
+  },
+  "page||What are the investigations for DKA?": {
+    "answer": "Based on the ICMR guidelines, the investigations for DKA are:\n\n* Spot capillary blood glucose (venous blood preferable in case of shock) [V1]\n* Serum ketone/urine ketone by dipstick) [V1]\n* VBG (for pH, bicarbonate, anion gap) [V1]\n* Na+/K+/BUN/Creatinine/ECG [V1]",
+    "entities": []
+  },
+  "graph||What are the investigations for DKA?": {
+    "answer": "Based on the provided guidelines, the investigations for diabetic ketoacidosis (DKA) are:\n\n* Spot capillary blood glucose (venous blood preferable in case of shock) [G1]\n* Venous blood gas (VBG) for pH, bicarbonate, and anion gap [G2]\n* Serum ketone or urine ketone by dipstick [G3, G4]\n* Sodium, potassium, blood urea nitrogen (BUN), creatinine, and ECG [G5, G6, G7, G8, G9]",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||What are the investigations for DKA?": {
+    "answer": "Based on the provided ICMR guidelines, the investigations for diabetic ketoacidosis (DKA) are:\n\n* Spot capillary blood glucose (venous blood preferable in case of shock) [G1, V1]\n* Serum ketone / urine ketone by dipstick [G3, G4, V1]\n* VBG (for pH, bicarbonate, anion gap) [G2, V1]\n* Na+ / K+ / BUN / Creatinine / ECG [G5, G6, G7, G8, G9, V1]",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||What common error involves insulin and IV fluids in DKA management?": {
+    "answer": "Based on the provided ICMR guidelines, the common errors involving insulin and IV fluids in DKA management are:\n- Initiating Insulin therapy before I/V fluid therapy [V4]\n- Stopping I/V insulin before S/C insulin given [V3]",
+    "entities": []
+  },
+  "page||What common error involves insulin and IV fluids in DKA management?": {
+    "answer": "ANSWER: Common errors/pitfalls in DKA diagnosis and management include:\n- Initiating Insulin therapy before I/V fluid therapy [V1]\n- Failure to review fluid replacement therapy particularly in elderly patients [V1]\n- Failure to identify underlying cause [V1]\n- Stopping I/V insulin before S/C insulin given [V1]",
+    "entities": []
+  },
+  "graph||What common error involves insulin and IV fluids in DKA management?": {
+    "answer": "Based on the provided ICMR guidelines, initiating insulin therapy before i/v fluid therapy is a contraindication [G7].",
+    "entities": [
+      "insulin",
+      "diabetic ketoacidosis",
+      "intravenous fluids"
+    ]
+  },
+  "hybrid||What common error involves insulin and IV fluids in DKA management?": {
+    "answer": "Initiating Insulin therapy before I/V fluid therapy [G7, V4].",
+    "entities": [
+      "insulin",
+      "diabetic ketoacidosis",
+      "intravenous fluids"
+    ]
+  },
+  "vector||What starting dose of basal insulin is recommended when switching to subcutaneous insulin after DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||What starting dose of basal insulin is recommended when switching to subcutaneous insulin after DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines [V1].",
+    "entities": []
+  },
+  "graph||What starting dose of basal insulin is recommended when switching to subcutaneous insulin after DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "subcutaneous insulin",
+      "insulin",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||What starting dose of basal insulin is recommended when switching to subcutaneous insulin after DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "subcutaneous insulin",
+      "insulin",
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||Is SGLT2 inhibitor therapy recommended in DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "page||Is SGLT2 inhibitor therapy recommended in DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||Is SGLT2 inhibitor therapy recommended in DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "hybrid||Is SGLT2 inhibitor therapy recommended in DKA?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": [
+      "diabetic ketoacidosis"
+    ]
+  },
+  "vector||Which guidelines list creatinine among their investigations?": {
+    "answer": "Based on the provided ICMR guidelines, creatinine is listed among the investigations in the following contexts:\n\n* [V1] source: diabetes_mellitus_type_2.pdf | • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG\n* [V3] source: diabetes_mellitus_type_2.pdf | (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle",
+    "entities": []
+  },
+  "page||Which guidelines list creatinine among their investigations?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||Which guidelines list creatinine among their investigations?": {
+    "answer": "Based on the provided ICMR guidelines, creatinine is listed among the investigations for:\n- Atrial fibrillation (basic condition) [G1]\n- Unstable angina (essential condition) [G2]\n- Chronic kidney disease (newly diagnosed patient) [G3]\n- Type 2 diabetes mellitus [G4]\n- Diabetic ketoacidosis [G5]",
+    "entities": [
+      "creatinine"
+    ]
+  },
+  "hybrid||Which guidelines list creatinine among their investigations?": {
+    "answer": "Based on the provided ICMR guidelines, creatinine is listed among the investigations for:\n- Atrial fibrillation (basic condition) [G1]\n- Unstable angina (essential condition) [G2]\n- Chronic kidney disease (newly diagnosed patient) [G3]\n- Type 2 diabetes mellitus [G4] [V1] [V3]\n- Diabetic ketoacidosis [G5]",
+    "entities": [
+      "creatinine"
+    ]
+  },
+  "vector||Which guidelines list echocardiography as an investigation?": {
+    "answer": "Based on the provided ICMR guidelines, Echocardiography is listed as an investigation in [V3].",
+    "entities": []
+  },
+  "page||Which guidelines list echocardiography as an investigation?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||Which guidelines list echocardiography as an investigation?": {
+    "answer": "Based on the provided ICMR guidelines, echocardiography is listed as an investigation for the following conditions:\n\n* Atrial fibrillation [G1]\n* Unstable angina [G2, G3]\n* Type 2 diabetes mellitus [G4]\n* Dengue fever [G5]",
+    "entities": [
+      "echocardiography"
+    ]
+  },
+  "hybrid||Which guidelines list echocardiography as an investigation?": {
+    "answer": "Based on the provided ICMR guidelines, echocardiography is listed as an investigation for the following conditions:\n\n* Atrial fibrillation (desirable) [G1]\n* Unstable angina (at district hospital [G2] / essential [G3])\n* Type 2 diabetes mellitus (as indicated) [G4]\n* Dengue fever (optional) [G5]",
+    "entities": [
+      "echocardiography"
+    ]
+  },
+  "vector||Which guidelines include electrolytes among their investigations?": {
+    "answer": "Based on the provided guidelines, electrolytes (specifically $\\text{Na}^+/\\text{K}^+$) are included among the investigations in the Diabetic Ketoacidosis guidelines [V1, V4] and Type 2 Diabetes Mellitus guidelines (which include $\\text{K}^+$) [V2].",
+    "entities": []
+  },
+  "page||Which guidelines include electrolytes among their investigations?": {
+    "answer": "Not covered in the provided ICMR guidelines.",
+    "entities": []
+  },
+  "graph||Which guidelines include electrolytes among their investigations?": {
+    "answer": "Based on the provided ICMR guidelines, electrolytes are included in the investigations for:\n- acute kidney injury (for a desirable condition) [G1]\n- atrial fibrillation (for a basic condition) [G2]\n- chronic kidney disease (for a newly diagnosed patient) [G3]",
+    "entities": [
+      "electrolytes"
+    ]
+  },
+  "hybrid||Which guidelines include electrolytes among their investigations?": {
+    "answer": "Based on the provided ICMR guidelines, electrolytes are included in the investigations for:\n- Acute kidney injury [G1]\n- Atrial fibrillation [G2]\n- Chronic kidney disease (specifically serum creatinine, electrolytes, bicarbonate for a newly diagnosed patient) [G3]",
+    "entities": [
+      "electrolytes"
+    ]
+  },
+  "vector||Which guidelines list an ECG among their investigations or monitoring?": {
+    "answer": "Based on the provided ICMR guidelines, an ECG is listed among the investigations in the following contexts:\n* As an investigation (Item 6) [V3].\n* As a 12-lead ECG, specifying what to look for including ventricular rate, chamber enlargement, pre-excitation, prior MI, bundle branch block, and QT interval [V4].\n* As part of optional investigations (prolonged ECG monitoring) [V1].",
+    "entities": []
+  },
+  "page||Which guidelines list an ECG among their investigations or monitoring?": {
+    "answer": "ANSWER: Basic investigations list \"12 lead ECG\" [V1]. Optional investigations list \"Prolonged ECG monitoring\" [V1]. Management also includes \"Careful ECG evaluation\" [V1].",
+    "entities": []
+  },
+  "graph||Which guidelines list an ECG among their investigations or monitoring?": {
+    "answer": "Based on the provided ICMR guidelines, an ECG is listed among the investigations or monitoring for the following conditions:\n\n* Acute kidney injury [G1, G2]\n* Unstable angina [G3, G4]\n* Type 2 diabetes mellitus [G5, G7]\n* Acute coronary syndrome [G6]\n* Diabetic ketoacidosis [G8]",
+    "entities": [
+      "ecg"
+    ]
+  },
+  "hybrid||Which guidelines list an ECG among their investigations or monitoring?": {
+    "answer": "Based on the provided ICMR guidelines, ECG is listed among investigations or monitoring for the following conditions:\n\n* **Acute kidney injury** [G1, G2]\n* **Unstable angina** [G3, G4]\n* **Type 2 diabetes mellitus** (Annual monitoring and diagnosis) [G5, G7]\n* **Acute coronary syndrome** [G6]\n* **Diabetic ketoacidosis** [G8]",
+    "entities": [
+      "ecg"
+    ]
   }
 }

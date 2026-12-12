@@ -8,10 +8,7 @@ import random
 load_dotenv()
 client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"])
 
-MODELS = [
-    "gemini-3.5-flash-lite",
-    "gemini-3.8-flash"
-]
+MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.1-flash-lite"]
 PAGES = pathlib.Path("data/pages")
 OUT = pathlib.Path("data/triples"); OUT.mkdir(parents=True, exist_ok=True)
 

@@ -40,6 +40,98 @@
  {"id":"m01","type":"multihop","question":"Which guidelines list creatinine among their investigations?","must_include":[["diabetic ketoacidosis","dka"],["diabetes mellitus","diabetes"],["atrial fibrillation","cardiology_1-1"],["angina","coronary","cardiology_1-4"]]},
  {"id":"m02","type":"multihop","question":"Which guidelines list echocardiography as an investigation?","must_include":[["dengue"],["atrial fibrillation","cardiology_1-1"],["angina","coronary","cardiology_1-4"]]},
  {"id":"m03","type":"multihop","question":"Which guidelines include electrolytes among their investigations?","must_include":[["acute kidney injury","aki"],["atrial fibrillation","cardiology_1-1"],["chronic kidney disease","ckd"]]},
- {"id":"m04","type":"multihop","question":"Which guidelines list an ECG among their investigations or monitoring?","must_include":[["acute kidney injury","aki"],["diabetic ketoacidosis","dka"],["diabetes mellitus","diabetes"],["angina","coronary","cardiology_1-4"]]}
+ {"id":"m04","type":"multihop","question":"Which guidelines list an ECG among their investigations or monitoring?","must_include":[["acute kidney injury","aki"],["diabetic ketoacidosis","dka"],["diabetes mellitus","diabetes"],["angina","coronary","cardiology_1-4"]]},
+
+  {
+    "id": "uti01",
+    "type": "single",
+    "question": "According to the primary/secondary care treatment section, what is the nitrofurantoin dose, frequency and duration?",
+    "must_include": [
+      ["100 mg", "100mg"],
+      ["BD", "twice daily", "twice a day", "two times a day"],
+      ["5 - 7 days", "5-7 days", "5–7 days", "5 to 7 days"]
+    ]
+  },
+  {
+    "id": "uti02",
+    "type": "single",
+    "question": "A patient with suspected uncomplicated UTI has fewer than three symptoms. Which dipstick, microscopy or culture findings can support the diagnosis?",
+    "must_include": [
+      ["leukocyte esterase", "leucocyte esterase"],
+      ["nitrite"],
+      [">10 WBC", "> 10 WBC", "more than 10 WBC", ">10 white blood cells", "more than 10 white blood cells"],
+      ["10^5", "10⁵", "100,000", "100000", "1,00,000"]
+    ]
+  },
+  {
+    "id": "uti03",
+    "type": "single",
+    "question": "Which abnormalities of temperature, heart rate, breathing and blood pressure are red flag signs in UTI? Include the temperature cut-off.",
+    "must_include": [
+      ["100 F", "100F", "100°F", "100 °F", "100˙F"],
+      ["tachycardia", "rapid heart rate", "fast heart rate"],
+      ["tachypnea", "tachypnoea", "rapid breathing", "fast breathing"],
+      ["hypotension", "low blood pressure"]
+    ]
+  },
+  {
+    "id": "uti04",
+    "type": "single",
+    "question": "In Option 1 empiric therapy for complicated UTI, which two alternative initial parenteral antibiotics are listed, and what is the weight-based dose of each?",
+    "must_include": [
+      ["gentamicin 5mg/kg", "gentamicin 5 mg/kg", "gentamycin 5mg/kg", "gentamycin 5 mg/kg"],
+      ["amikacin 15 mg/kg", "amikacin 15mg/kg"]
+    ]
+  },
+  {
+    "id": "uti05",
+    "type": "single",
+    "question": "A patient with a urinary catheter develops fever and flank pain. What should be done about the catheter, and how should the infection be treated?",
+    "must_include": [
+      ["change catheter", "change the catheter", "catheter change", "replace the catheter", "catheter should be changed"],
+      ["complicated UTI", "complicated urinary tract infection"]
+    ]
+  },
+  {
+    "id": "uti06",
+    "type": "single",
+    "question": "In the symptomatic treatment section, which item is immediately followed by the instruction 'Avoid if patient on nitrofurantoin', and which drug is listed for pain relief?",
+    "must_include": [
+      ["urine alkalizer", "urinary alkalizer", "urine alkaliser", "urinary alkaliser", "citrate based solutions", "citrate-based solutions"],
+      ["paracetamol", "acetaminophen"]
+    ]
+  },
+  {
+    "id": "uti07",
+    "type": "single",
+    "question": "Which situations are listed as reasons to refer a patient with UTI?",
+    "must_include": [
+      ["complicated UTI", "complicated urinary tract infection"],
+      ["red flag", "red-flag", "red flag signs"],
+      ["recurrent UTI", "recurrent urinary tract infection", "recurrent infection"],
+      ["instrumentation", "recent instrumentation", "recent urological instrumentation"]
+    ]
+  },
+  {
+    "id": "uti08",
+    "type": "single",
+    "question": "Which oral antibiotics are listed for lower UTI in older children?",
+    "must_include": [
+      ["cefixime"],
+      ["ofloxacin"],
+      ["ciprofloxacin"],
+      ["amoxyclav", "amoxiclav", "amox/clav", "co-amoxiclav", "amoxicillin-clavulanate", "amoxicillin clavulanate"]
+    ]
+  },
+  {
+    "id": "uti09",
+    "type": "not_covered",
+    "question": "What dose of meropenem should be given for complicated UTI caused by an ESBL-producing organism?"
+  },
+  {
+    "id": "uti10",
+    "type": "not_covered",
+    "question": "What is the mg/kg dose of oral cefixime for a child with lower UTI?"
+  }
 
 ]
